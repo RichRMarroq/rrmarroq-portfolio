@@ -1,128 +1,173 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RichRMarroq</title>
   <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css" rel="stylesheet">
   <style>
-    .carousel-inner > .item > img, .carousel-inner > .item > a > img {
-    width: 50%;
-}
+    .body>.header>.nav {
+      position: fixed;
+      top: 0;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    .row {
+      margin-top: 20px;
+    }
+
+    .carousel-inner>.carousel-item {
+      background-color: #000000;
+    }
+
+    .carousel-inner>.carousel-item>img {
+      width: auto;
+      height: 500px;
+      overflow: hidden;
+      margin: auto;
+    }
   </style>
 </head>
+
 <body>
-  <div class="container">
-    <div class="row">
-      <div class="col-12">
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-          <div class="container-fluid">
-            <a class="navbar-brand" href="#">RichRMarroq</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-collapse-2faeec5e-f966-4626-a6d9-840feeeb75b2" aria-controls="navbar-collapse-2faeec5e-f966-4626-a6d9-840feeeb75b2" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon">
+  <header>
+    <nav class="navbar navbar-expand-lg bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">RichRMarroq</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbar-collapse-2faeec5e-f966-4626-a6d9-840feeeb75b2"
+          aria-controls="navbar-collapse-2faeec5e-f966-4626-a6d9-840feeeb75b2" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon">
+          </span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-collapse-2faeec5e-f966-4626-a6d9-840feeeb75b2">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#" aria-current="page">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#About-Me">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="files/Richard_Ryan_Marroquin_Resume.pdf" target="_blank">Resume</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <h2 class="h2 text-center">Richard Ryan Marroquin</h2>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-8">
+          <div class="carousel slide" id="carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button class="active" type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960"
+                data-bs-slide-to="0" aria-current="true" aria-label="Slide 1">
+              </button>
+              <button type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide-to="1"
+                aria-current="false" aria-label="Slide 2">
+              </button>
+              <button type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide-to="2"
+                aria-current="false" aria-label="Slide 3">
+              </button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img class="d-block" src="images/fountain-grad-photo.jpeg" alt="Carousel image" />
+              </div>
+              <div class="carousel-item ">
+                <img class="d-block" src="images/headshot.jpeg" alt="Carousel image" />
+              </div>
+              <div class="carousel-item ">
+                <img class="d-block" src="images/wedding.jpeg" alt="Carousel image" />
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button"
+              data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true">
               </span>
+              <span class="visually-hidden">prev</span>
             </button>
-            <div class="collapse navbar-collapse" id="navbar-collapse-2faeec5e-f966-4626-a6d9-840feeeb75b2">
-              <ul class="navbar-nav mb-2 mb-lg-0">
-                <li class="nav-item">
-                  <a class="nav-link active" href="#" aria-current="page">Home</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link " href="#">About Me</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link " href="#">Projects</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link " href="files/Richard_Ryan_Marroquin_Resume.pdf" target="_blank">Resume</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </nav>
-      </div>
-    </div>
-    <div class="row">
-      <div class="col-12">
-        <h3 class="h3 text-center">Richard Ryan Marroquin</h3>
-        <div class="carousel slide" id="carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-ride="carousel">
-          <div class="carousel-indicators">
-            <button class="active" type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide-to="0" aria-current="true" aria-label="Slide 1">
+            <button class="carousel-control-next" type="button"
+              data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true">
+              </span>
+              <span class="visually-hidden">next</span>
             </button>
-            <button type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide-to="1" aria-current="false" aria-label="Slide 2">
-            </button>
-            <button type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide-to="2" aria-current="false" aria-label="Slide 3">
-            </button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <img class="d-block w-100" src="images/fountain-grad-photo.jpeg" alt="Carousel image"/>
-              <div class="carousel-caption d-none d-md-block">
-                <h5>UCI Grad</h5>
-                <p>Photo showing me standing in front of the Bellagio Fountain in Las Vegas with my graduate cap on.</p>
-              </div>
-            </div>
-            <div class="carousel-item ">
-              <img class="d-block w-100" src="images/raiders.jpeg" alt="Carousel image"/>
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Raiders</h5>
-                <p>Photo showing me with the Las Vegas Raiders team.</p>
-              </div>
-            </div>
-            <div class="carousel-item ">
-              <img class="d-block w-100" src="images/wedding.jpeg" alt="Carousel image"/>
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Wedding</h5>
-                <p>Photo showing me at my wedding.</p>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true">
-            </span>
-            <span class="visually-hidden">prev</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carousel-1111c581-ea5c-4e85-b11a-9f044c64b960" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true">
-            </span>
-            <span class="visually-hidden">next</span>
-          </button>
-        </div>
-        <div class="row">
-          <div class="col-4">
-            <div class="card">
-              <div class="card-header">Past</div>
-              <div class="card-body">
-                <p class="card-text">Card content</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="card">
-              <div class="card-header">Present</div>
-              <div class="card-body">
-                <p class="card-text">Card content</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="card">
-              <div class="card-header">Future</div>
-              <div class="card-body">
-                <p class="card-text">Card content</p>
-              </div>
-            </div>
           </div>
         </div>
-        <div class="row">
-          <div class="col-6">
+        <div class="col-4">
+          <div class="text-end">
+            <h3 class="h3" align="center">HelloWorld</h3>
           </div>
-          <div class="col-6">
+          <div>
+            <p class="text-end">Welcome to my personal website! Here you can find information about me, my projects, and
+              my resume. Feel free to explore and learn more about who I am and what I do.</p>
           </div>
         </div>
       </div>
+      <div class="row">
+        <div class="col-4">
+          <h4 class="h3 text-center" id="About-Me">About Me</h4>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-4">
+          <div class="card border-secondary mb-3">
+            <div class="card-header bg-light text-dark">Past</div>
+            <div class="card-body">
+              <p class="card-text">In my early life, I was always interested in technology and programming. Throughout
+                High School, I tried to self-teach myself various programming languages and technologies. I eventually
+                got a formal education in computer science after receiving my degree in Computer Science and Engineering
+                from the University of California, Irvine in 2020.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card border-secondary mb-3">
+            <div class="card-header bg-light text-dark">Present</div>
+            <div class="card-body">
+              <p class="card-text">I am currently working as a software engineer at a healthcare company in Irvine,
+                California. I am passionate about creating innovative solutions and contributing to the development of
+                Healthcare IT.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card border-secondary mb-3">
+            <div class="card-header bg-light text-dark">Future</div>
+            <div class="card-body">
+              <p class="card-text">I plan to continue growing as a software engineer and taking on more challenging
+                projects. I am also interested in pursuing additional certifications and staying up-to-date with the
+                latest technologies in the field.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-6">
+        </div>
+        <div class="col-6">
+        </div>
+      </div>
     </div>
-  </div>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </main>
+  <footer class="text-center mt-4">
+    <p>&copy; 2026 Richard Ryan Marroquin. All rights reserved.</p>
+  </footer>
 </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </html>

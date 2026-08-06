@@ -60,4 +60,5 @@ After receiving my AWS Certified Cloud Practitioner certification, I felt more t
 
 #### Notes: ####
     - Found a theme "Lux" that I like: https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css
-    - 
+    - Taking lots of inspiration from: https://diogotc.com/
+    
