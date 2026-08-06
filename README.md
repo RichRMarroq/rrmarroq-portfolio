@@ -48,3 +48,16 @@ After receiving my AWS Certified Cloud Practitioner certification, I felt more t
 ### Phase 2 - Deploy using a CDN (CloudFront)
 
 **Success Criteria**: Setup a CDN that uses the static S3 to host 
+
+**URL:** d2b7u2pkg9j8rh.cloudfront.net
+
+#### Notes: ####
+    - 
+
+### Phase 3 - Cleanup website
+
+**Success Criteria**: Apply boostrap 5 CSS theming and create an initial layout for a dashboard page.
+
+#### Notes: ####
+    - Found a theme "Lux" that I like: https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css
+    - 
