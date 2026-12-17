@@ -61,4 +61,4 @@ After receiving my AWS Certified Cloud Practitioner certification, I felt more t
 #### Notes: ####
     - Found a theme "Lux" that I like: https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/lux/bootstrap.min.css
     - Taking lots of inspiration from: https://diogotc.com/
-    
+    - Found that my CDN was caching my index.html too well. Added in an invalidation on /* while still developing the website and will create a more refined invalidation list for actual data that will be updating more frequently.
